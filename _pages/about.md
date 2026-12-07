@@ -74,6 +74,12 @@ My research interests lie in <span class="accent">millimeter-wave radar-based mu
 
 ---
 
+🔹 Tiezhen Jiang, **<u>Long Zhuang*</u>**, Qi An, Jianhua Wang, Kai Xiao, and Anqi Wang.<br>
+*T-RODNet: Transformer for Vehicular Millimeter-Wave Radar Object Detection.* [Paper](https://ieeexplore.ieee.org/document/9989400) [Code](https://github.com/Zhuanglong2/T-RODNet)<br>
+<i>IEEE Transactions on Instrumentation and Measurement</i>, 2023.
+
+---
+
 🔹 **<u>Long Zhuang</u>**, Yiqing Yao\*, Nuo Li, Zijian Wang, Lingtong Zhong, Zijing Zhang, and Tao Zhang.  
 *4DRC-OC: Online Calibration of 4D Millimeter Wave Radar-Camera With Depth Map Assistance.* [Paper](https://ieeexplore.ieee.org/document/10950073) [Code](https://github.com/Zhuanglong2/4DRC-OC)<br>
 <i>IEEE Robotics and Automation Letters</i>, 2025.  
@@ -108,11 +114,6 @@ My research interests lie in <span class="accent">millimeter-wave radar-based mu
 *Design of dual-band filtering patch antenna slot coupling feed.* [Paper](https://www.cambridge.org/core/journals/international-journal-of-microwave-and-wireless-technologies/article/abs/design-of-dualband-filtering-patch-antenna-slot-coupling-feed/9588005D36E787CF1AEB3C0F640AEACD)<br>
 <i>International Journal of Microwave and Wireless Technologies</i>, 2024.  
 
----
-
-🔹 Tiezhen Jiang, **<u>Long Zhuang*</u>**, Qi An, Jianhua Wang, Kai Xiao, and Anqi Wang.<br>
-*T-RODNet: Transformer for Vehicular Millimeter-Wave Radar Object Detection.* [Paper](https://ieeexplore.ieee.org/document/9989400) [Code](https://github.com/Zhuanglong2/T-RODNet)<br>
-<i>IEEE Transactions on Instrumentation and Measurement</i>, 2023.
 
 
 ## 📖 Education
